@@ -32,14 +32,14 @@ et _repo_, kort for _repository_.
 
 1. Hver bruker som ønsker å bidra lager en _fork_, sin egen kopi av _repo_-et.
 
-2. Brukeren lagrer (kallt `clone` på engelsk) sin _fork_ lokalt på sin
+2. Brukeren lagrer (kalt _clone_ på engelsk) sin _fork_ lokalt på sin
    datamaskin.
 
 2. En bruker lager en _branch_ i sin egen _fork_, for å gjøre endringer.
 
 3. Brukeren kan _commit_-e endringer gjort i en _branch_,
 
-6. Når du er ferdig med å _commite_ kan du _push_-e endringene til internett for
+6. Når du er ferdig med å _commit_-e kan du _push_-e endringene til Internett for
    å gjøre den klar for deling med resten.
 
 6. Brukeren legger inn en _pull request_ (ofte forkortet PR) og ber om at
