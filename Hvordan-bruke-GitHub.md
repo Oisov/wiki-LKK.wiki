@@ -47,12 +47,12 @@ et _repo_, kort for _repository_.
 6. Brukeren legger inn en _pull request_ (ofte forkortet PR) og ber om at
    endringene hun har gjort lokalt blir _merge_-t med _repo_-et.
 
+   ![Oversikt over arbeidsflyt med
+   Git](https://github.com/Oisov/wiki-LKK/blob/master/Git/git_workflow.png)
+
 8. Alle kan se og kommentere på _PR_-en, før en administrator kan _merge_ filene.
 
 9. Endringene som brukeren gjorde i sin _branch_ er nå en del av _repo_-et.
-
-![Oversikt over arbeidsflyt med
-Git](https://github.com/Oisov/wiki-LKK/blob/master/Git/git_workflow.png)
 
 ## Komme i gang med Git
 
