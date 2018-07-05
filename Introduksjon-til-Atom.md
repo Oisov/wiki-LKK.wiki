@@ -9,7 +9,7 @@ tilbyr sømløs integrasjon med Git og Markdown. Det aller beste er imidlertid a
 Atom er relativt enkelt å komme i gang med! Hva venter du på? La oss sette i
 gang.
 
-![Bilde av atom i bruk](atom-faktisk-jobbing.png)
+![Bilde av atom i bruk](https://github.com/Oisov/wiki-LKK/blob/master/Atom/atom-faktisk-jobbing.png)
 
 ## Installasjon
 
