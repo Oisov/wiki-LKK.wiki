@@ -1,5 +1,6 @@
 <p align="center">
-<img border="0" alt="Dropbox logo" src="https://github.com/Oisov/wiki-LKK/blob/master/Dropbox/dropbox_logo_2.png">
+<img border="0" alt="Dropbox logo" src="https://github.com/Oisov/wiki-LKK/blob/master/Dropbox/dropbox_logo_2.png"
+width="480">
 </p>
 
 # Introduksjon
