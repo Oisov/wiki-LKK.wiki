@@ -1,4 +1,9 @@
-![Bilde av Atom sin logo](https://github.com/Oisov/wiki-LKK/blob/master/Atom/Atom_icon.svg)
+<p align="center">
+<a href="https://atom.io/">
+<img border="0" alt="W3Schools" src="https://github.com/Oisov/wiki-LKK/blob/master/Atom/Atom_icon.svg" width="480">
+</a>
+</p>
+
 
 
 # Introduksjon
