@@ -35,7 +35,9 @@ et _repo_, kort for _repository_.
 2. Brukeren lagrer (kalt _clone_ på engelsk) sin _fork_ lokalt på sin
    datamaskin.
 
-2. En bruker lager en _branch_ i sin egen _fork_, for å gjøre endringer.
+2. En bruker lager en _branch_ i sin egen _fork_, og bytter til den.
+
+4. Brukeren gjør endringer i en eller flere filer, eller legger til noe helt nytt.
 
 3. Brukeren kan _commit_-e endringer gjort i en _branch_,
 
@@ -45,9 +47,9 @@ et _repo_, kort for _repository_.
 6. Brukeren legger inn en _pull request_ (ofte forkortet PR) og ber om at
    endringene hun har gjort lokalt blir _merge_-t med _repo_-et.
 
-Alle kan se og kommentere på _PR_-en, før en administrator kan _merge_ filene.
+8. Alle kan se og kommentere på _PR_-en, før en administrator kan _merge_ filene.
 
-Endringene som brukeren gjorde i sin _branch_ er nå en del av _repo_-et.
+9. Endringene som brukeren gjorde i sin _branch_ er nå en del av _repo_-et.
 
 ![Oversikt over arbeidsflyt med
 Git](https://github.com/Oisov/wiki-LKK/blob/master/Git/git_workflow.png)
