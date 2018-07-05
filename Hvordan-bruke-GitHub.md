@@ -130,7 +130,7 @@ Til venstre har du en oversikt over alle filene som er endret i _branch_-en du
 jobber i. Nederst er en boks der du kan skrive et sammendrag av hva du har
 gjort, for eksempel `Laget ny oppgave om en katt i verdensrommet`. Om du ønsker
 å skrive litt mer kan du gjøre det i boksen under. Trykk `Commit to [navn på
-_branch_]` og vent til det er gjort.
+branch]` og vent til det er gjort.
 
 Så trykker du `ctrl + P` for å _push_-e. Hvis du foretrekker å klikke kan du
 finne `Branch`i menylinjen og velge `Push` eller bare trykke `Publish branch`
