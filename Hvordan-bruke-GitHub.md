@@ -8,32 +8,39 @@ bruker vi GitHub, ofte bare kalt Git. Dette er programvare som gir flere brukere
 muligheten til å jobbe i et prosjekt samtidig, laste opp hver sine deler, og så
 sette alt sammen til ett stort prosjekt.
 
-**Digresjon:** Tenk deg at kodeklubbens nettside er som en stor kake, som en rekke 
-flittige kokker jobber sammen om å lage. Dersom du bare begynner å endre direkte 
-på kaken kan det være du endrer noe de andre kokkene var så fornøyd med, eller 
-kanskje du ved ett uhell brukte pepper i stedet for kanel. For å hindre disse 
-uhellene bruker vi *versjonskontroll*. 
+Vi kan bruke ordtaket "jo flere kokker jo mer søl" når vi jobber med en side som
+Kodeklubbens nettside. Tenk på nettsiden som en stor kake som mange flittige
+kokker jobber sammen om å lage. Dersom du begynner å endre direkte på kaken kan
+det hende du endrer noe de andre kokkene var veldig fornøyde med, eller kanskje
+du ved et uhell brukte et kilo pepper i stedet for en teskje. For å hindre disse
+uhellene bruker vi _versjonskontroll_.
 
-Veldig enkelt så fungerer det slik: først lager du ett speilbilde av kaken på internett og så lagrer du dette speilbildet lokalt på din maskin. Å arbeide på hele kaken samtidig blir fort veldig uoversiktlig, spesielt når en skal prøve å sette sammen igjen alle de ulike speilbildene til en superkake. Så derfor deler vi opp kaken i mindre kakestykker som du kan arbeide med individuelt. Så gjør du forbedringene du ønsker på dette lille kakestykke, kanskje du legger på mer melis eller masse sukkerspinn! Når du er fornøyd med forbedringene du har gjort på ett kakestykke kan du be kodeklubbens bakerene se over arbeidet. Sannsynligvis
-ber de deg om å gjøre mindre endringer først, men deretter vil ett lite stykke av kodeklubbens kake bli byttet ut med kakestykket du forbedret. 
+Helt enkelt fungerer det slik at du lager en kopi av prosjektet på Internett, og
+så en lokal kopi på datamaskinen din. Så deler du prosjektet opp i flere stykker
+du kan jobbe på individuelt. Du gjør forbedringene på en liten bit først, og så
+kan du be en administrator i Kodeklubben om å bytte ut den tilsvarende biten i
+det opprinnelige prosjektet med den du har forbedret. Det kan hende du får
+beskjed om å gjøre noen mindre endringer, men så vil en del av Kodeklubbens
+prosjekt være forbedret med dine endringer.
 
-## Oppsumering
+## Oppsummering
 
-Dette er ideèn bak Git og i praksis så fungerer det slik:
-
-Det er en felles samling av filer som nettsiden bygges opp av (her:
-  [github.com/kodeklubben](https://github.com/kodeklubben/oppgaver)). Dette
-  kalles et _repo_, kort for _repository_.
+Dette er ideen bak Git, og i praksis fungerer det slik: Det er en felles samling
+av filer som nettsiden bygges opp av (her:
+[github.com/kodeklubben](https://github.com/kodeklubben/oppgaver)). Dette kalles
+et _repo_, kort for _repository_.
 
 1. Hver bruker som ønsker å bidra lager en _fork_, sin egen kopi av _repo_-et.
 
-2. Brukeren lagrer (kallt `clone` på engelsk) sin _fork_ lokalt på sin datamaskin. 
+2. Brukeren lagrer (kallt `clone` på engelsk) sin _fork_ lokalt på sin
+   datamaskin.
 
 2. En bruker lager en _branch_ i sin egen _fork_, for å gjøre endringer.
 
-3. Brukeren kan _commit_-e endringer gjort i en _branch_, 
+3. Brukeren kan _commit_-e endringer gjort i en _branch_,
 
-6. Når du er ferdig med å _commite_ kan du _push_-e endringene til internett for å  gjøre den klar for deling med resten.
+6. Når du er ferdig med å _commite_ kan du _push_-e endringene til internett for
+   å gjøre den klar for deling med resten.
 
 6. Brukeren legger inn en _pull request_ (ofte forkortet PR) og ber om at
    endringene hun har gjort lokalt blir _merge_-t med _repo_-et.
@@ -42,8 +49,8 @@ Alle kan se og kommentere på _PR_-en, før en administrator kan _merge_ filene.
 
 Endringene som brukeren gjorde i sin _branch_ er nå en del av _repo_-et.
 
-![Oversikt over arbeidsflyt med Git](https://github.com/Oisov/wiki-LKK/blob/master/Git/git_workflow.png)
-
+![Oversikt over arbeidsflyt med
+Git](https://github.com/Oisov/wiki-LKK/blob/master/Git/git_workflow.png)
 
 ## Komme i gang med Git
 
